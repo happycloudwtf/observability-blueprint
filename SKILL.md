@@ -1,6 +1,6 @@
 ---
 name: observability-blueprint
-description: Design, implement, or review consistent observability for an application or service. Use for structured logs and severity levels, request and correlation IDs, stable error codes, metrics and cardinality, distributed traces, health checks, audit events, dashboards, alerts, SLO monitoring, or diagnosing missing, noisy, or sensitive telemetry. Reuse project conventions and verify signals end to end without requiring a specific stack.
+description: Design, implement, or review consistent observability for an application or service. Use for structured logs, correlation IDs, error codes, metrics and cardinality, distributed traces, health checks, audit events, dashboards, alerts, SLO monitoring, or missing, noisy, or sensitive telemetry. Focus on operational signals; combine with performance guidance when measuring or optimizing workload performance. Reuse project conventions and verify signals end to end.
 ---
 
 # Observability Blueprint
